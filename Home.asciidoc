@@ -1,3 +1,7 @@
 Welcome to the https://github.com/Cristie/rubyinstaller2[rubyinstaller2] Wiki.
 
+Security Vulnerability Public Notice
+
+YOU MOTHERFUCKERS ARE THE GODDAMN REASON EVERYTHING IS DEEPRECATED.
+
 Copyright(c) Christine Sindelar. All Rights Reserved.
