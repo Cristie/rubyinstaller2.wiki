@@ -2,6 +2,6 @@ Welcome to the https://github.com/Cristie/rubyinstaller2[rubyinstaller2] Wiki.
 
 Security Vulnerability Public Notice
 
-YOU MOTHERFUCKERS ARE THE GODDAMN REASON EVERYTHING IS DEEPRECATED.
+There is a security vulnerability in one or more of https://github.com/rails/rails[rails] dependencies. Learn more, https://github.com/Cristie/rails/wiki[rails Wiki Home]. Subsequently, any and all development of this https://github.com/oneclick/rubyinstaller2[prototype] of https://github.com/Cristie/rails[rails] are affected.
 
 Copyright(c) Christine Sindelar. All Rights Reserved.
